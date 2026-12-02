@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css?family=Michroma&display=swap');
+
+
+body {
+    font-family: Michroma, serif;
+    background: linear-gradient(90deg, #00009c 0%, #000000 100%);
+}
+
+p {
+    color:aquamarine ;
+}
+
+.nav-link {
+    color:aquamarine ;
+}
+
+.navbar-nav .nav-link.active {
+    color: rgb(141, 141, 141);
+}
+
+.navbar-brand img {
+    width: 40px;
+}
+
+.navbar-toggler {
+    background-color: rgb(141, 141, 141);;
+}
+
+.col-lg-4 col-md-6 img {
+    width: 200px;
+}
+
+.sidebar {
+    color: aquamarine;
+    background: linear-gradient(270deg, #00009c 0%, #000000 100%);
+}
+
+.card {
+    background: linear-gradient(270deg, #00009c 0%, #000000 100%);
+    color: aquamarine;
+}
+
+.card a {
+    text-decoration: none;
+    color: aquamarine;
+}
+
+.slide-text,
+.footer-text {
+    color: aquamarine;
+    margin: auto auto;
+}
+
+.footer-main-class,
+.btn-outline-primary {
+    background: linear-gradient(270deg, #00009c 0%, #000000 100%);    
+}
+.media-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 755px) {
+    .carousel-indicators {
+        display: none;
+    }
+}
+
+.nav-items {
+    display: block;
+    text-decoration: none;
+    justify-content: center;
+    align-items: center;
+}
